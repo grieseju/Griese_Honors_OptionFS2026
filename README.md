@@ -4,4 +4,4 @@ Repository includes:
 - Honors Notebook with Visualizations and Analysis
 - Abstract PDF
 - Presentation PPT File
-Datasets are not included in the repository as they exceed GitHub's size limit of 200 MB.
+- Datasets are not included in the repository as they exceed GitHub's size limit of 200 MB.
